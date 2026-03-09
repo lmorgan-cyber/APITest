@@ -1,0 +1,25 @@
+{
+  "name": "apitest",
+  "version": "1.0.0",
+  "description": "Your task is to simulate a real-world API call using the JSONPlaceholder API. You will:",
+  "main": "task.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lmorgan-cyber/APITest.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/lmorgan-cyber/APITest/issues"
+  },
+  "homepage": "https://github.com/lmorgan-cyber/APITest#readme",
+  "dependencies": {
+    "axios": "^1.13.6",
+    "dotenv": "^17.3.1"
+  }
+}
